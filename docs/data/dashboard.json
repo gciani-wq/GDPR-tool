@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2026-12-08T17:59:45Z",
+  "generated_utc": "2026-12-09T20:28:09Z",
   "stats": {
     "total_items": 125,
     "changes_7d": 3,
-    "changes_30d": 30,
+    "changes_30d": 29,
     "sources_count": 4,
     "by_source": {
       "AEPD (Spagna)": 49,
@@ -12,9 +12,9 @@
       "EDPB (UE)": 35
     },
     "by_relevance": {
-      "high": 25,
+      "high": 26,
       "medium": 67,
-      "low": 33
+      "low": 32
     }
   },
   "timeline": [
@@ -462,6 +462,11 @@
       "date": "2026-12-08",
       "new": 0,
       "changed": 0
+    },
+    {
+      "date": "2026-12-09",
+      "new": 0,
+      "changed": 0
     }
   ],
   "items": [
@@ -475,7 +480,7 @@
       "status": "seen",
       "category": "Linee guida",
       "relevance": "high",
-      "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha pubblicato una nuova guida relativa al trattamento dei dati biometrici per il controllo degli accessi alle strutture. Il documento definisce i criteri interpretativi dell'autorità sui requisiti di liceità, necessità e proporzionalità (ex art. 9 GDPR) e costituisce un riferimento essenziale per valutare la conformità dei sistemi di accesso b…",
+      "summary": "L'AEPD (Spagna) ha pubblicato una nuova guida sul trattamento dei dati biometrici per il controllo degli accessi alle strutture. La pubblicazione impatta la compliance aziendale, richiedendo di verificare la liceità, la necessità e la proporzionalità dell'uso di tecnologie biometriche e la presenza di idonee basi giuridiche ai sensi del GDPR.",
       "first_seen": "2026-12-06",
       "last_change": "2026-12-06",
       "ts": 1796288400
@@ -520,7 +525,7 @@
       "status": "seen",
       "category": "Linee guida",
       "relevance": "medium",
-      "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha pubblicato una nuova guida orientativa per la comunità educativa, articolata in oltre cento domande e risposte. Lo strumento offre chiarimenti pratici sull'applicazione del GDPR nel contesto scolastico, risultando di interesse per l'adeguamento dei trattamenti di dati personali da parte di istituzioni scolastiche e relativi fornitori.",
+      "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha pubblicato una nuova guida destinata alla comunità educativa. Il documento raccoglie oltre cento domande e risposte volte a chiarire l'applicazione della normativa sulla protezione dei dati nel contesto scolastico, costituendo un riferimento operativo per la compliance dei trattamenti condotti da istituti e operatori del settore.",
       "first_seen": "2026-11-30",
       "last_change": "2026-11-30",
       "ts": 1796029200
@@ -550,7 +555,7 @@
       "status": "seen",
       "category": "Comunicazione / News",
       "relevance": "low",
-      "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) è stata insignita del premio per la sua attività in ambito di cyberdifesa ai Premi Escudo Digital. Trattandosi di un riconoscimento istituzionale legato alla sicurezza informatica, la notizia ha un valore puramente informativo e non comporta nuovi obblighi né variazioni operative per la compliance GDPR.",
+      "summary": "L'Agenzia Spagnola per la Protezione dei Dati (AEPD) ha ricevuto il \"Premio per il lavoro nella Cyberdifesa\" ai Premi Escudo Digital. Si tratta di una notizia a carattere prevalentemente istituzionale che riconosce l'operato dell'Autorità nel settore della sicurezza informatica, senza introdurre nuovi obblighi o variazioni operative di compliance GDPR.",
       "first_seen": "2026-11-26",
       "last_change": "2026-11-26",
       "ts": 1795688545
@@ -564,8 +569,8 @@
       "date": "Thu, 26 Nov 2026 10:00:00 +0100",
       "status": "seen",
       "category": "Comunicazione / News",
-      "relevance": "low",
-      "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) e la sua Rete di gruppi di ricerca hanno firmato una dichiarazione congiunta sulle priorità di ricerca relative a privacy e nuove tecnologie. L'atto rileva ai fini della compliance poiché orienta l'analisi dei rischi emergenti e anticipa le possibili aree di attenzione regolatoria sull'impatto delle nuove tecnologie.",
+      "relevance": "medium",
+      "summary": "L'AEPD e la sua rete di gruppi di ricerca hanno sottoscritto una dichiarazione congiunta per definire le priorità di ricerca su privacy e nuove tecnologie. L'iniziativa rileva per la compliance in quanto evidenzia le aree di attenzione strategica dell'Autorità sulle tecnologie emergenti, utili per orientare le future valutazioni d'impatto e l'analisi dei rischi.",
       "first_seen": "2026-11-26",
       "last_change": "2026-11-26",
       "ts": 1795683600
@@ -595,7 +600,7 @@
       "status": "seen",
       "category": "Comunicazione / News",
       "relevance": "low",
-      "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha annunciato la propria presenza con uno spazio dedicato nell'ambito delle Giornate STIC, incentrato sulla relazione tra cibersicurezza e protezione dei dati. L'evento rileva per la compliance in quanto evidenzia la crescente convergenza tra la sicurezza delle informazioni e l'applicazione dei principi del GDPR.",
+      "summary": "L'AEPD ha partecipato con una sessione dedicata alle Giornate STIC, incentrata sull'intersezione tra cybersicurezza e protezione dei dati personali. Trattandosi di una nota stampa relativa a un evento istituzionale, l'iniziativa ha finalità divulgative e non introduce nuovi obblighi regolatori diretti per i titolari del trattamento.",
       "first_seen": "2026-11-26",
       "last_change": "2026-11-26",
       "ts": 1795525393
@@ -610,7 +615,7 @@
       "status": "seen",
       "category": "Comunicazione / News",
       "relevance": "low",
-      "summary": "Il Vice Direttore della AEPD, Francisco Pérez Bes, è stato eletto membro della Mesa del Convenio 108 del Consiglio d'Europa. La notizia evidenzia la partecipazione attiva dell'autorità spagnola alla governance internazionale del trattato di riferimento sulla protezione dei dati, senza implicare impatti diretti immediati sulle procedure operative di compliance per i titolari.",
+      "summary": "Il vice-direttore dell'AEPD, Francisco Pérez Bes, è stato eletto membro dell'Ufficio di Presidenza (Mesa) della Convenzione 108, trattato internazionale di riferimento per la protezione dei dati. L'evento ha rilevanza puramente istituzionale e di governance internazionale, senza impatto operativo diretto o immediato sugli adempimenti di compliance GDPR per i titolari del trattamento.",
       "first_seen": "2026-11-26",
       "last_change": "2026-11-26",
       "ts": 1795175158
@@ -775,7 +780,7 @@
       "status": "seen",
       "category": "Linee guida",
       "relevance": "high",
-      "summary": "L'AEPD ha pubblicato 'El estatuto del delegado de protección de datos', offrendo orientamenti su indipendenza, garanzie organizzative e prevenzione dei conflitti di interesse del DPO. Il documento è di primaria rilevanza per valutare il corretto posizionamento del DPO e l'adeguamento alle prescrizioni dell'art. 38 del GDPR.",
+      "summary": "L'Autorità spagnola (AEPD) ha pubblicato lo 'Estatuto del delegado de protección de datos', fornendo orientamenti su indipendenza, garanzie organizzative e gestione dei conflitti di interesse del DPO. Il documento rileva per la compliance GDPR in quanto offre criteri guida per la corretta integrazione e tutela della figura del DPO all'interno dell'assetto organizzativo.",
       "first_seen": "2026-11-19",
       "last_change": "2026-11-19",
       "ts": 1795078800
@@ -805,7 +810,7 @@
       "status": "seen",
       "category": "Provvedimento / Decisione",
       "relevance": "medium",
-      "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha archiviato le proprie azioni istruttorie nei confronti di TikTok a seguito dell'avvio di un procedimento giudiziario promosso dal Ministerio Fiscal. Per i consulenti di compliance, l'evento illustra l'applicazione del principio di coordinamento e prevalenza dell'azione giudiziaria rispetto ai procedimenti sanzionatori dell'autorità amminist…",
+      "summary": "L'AEPD ha archiviato le procedure istruttorie nei confronti di TikTok a seguito della denuncia presentata dal Ministerio Fiscal in sede giudiziaria. Il provvedimento attua il principio di prevalenza dell'azione giudiziaria rispetto al procedimento amministrativo sanzionatorio. La decisione rileva per comprendere l'interazione tra azioni penali/civili e procedimenti di compliance GDPR.",
       "first_seen": "2026-11-17",
       "last_change": "2026-11-17",
       "ts": 1794825044
@@ -925,7 +930,7 @@
       "status": "seen",
       "category": "Comunicazione / News",
       "relevance": "low",
-      "summary": "L'AEPD ha diffuso una comunicazione relativa alla diretta del secondo episodio della serie 'Las claves', intitolato '¿Cómo decide un algoritmo?'. L'evento approfondisce il funzionamento e le logiche del processo decisionale algoritmico. Trattandosi di un'iniziativa divulgativa, non impone nuovi obblighi formali, ma conferma il rilievo strategico del tema dell'IA per la compliance.",
+      "summary": "L'AEPD ha pubblicato un invito a seguire in diretta il secondo episodio del format 'Las claves', focalizzato sulle modalità di decisione degli algoritmi. L'evento ha finalità divulgative in materia di decisioni automatizzate e intelligenza artificiale, temi rilevanti per i principi di trasparenza e accountability del GDPR.",
       "first_seen": "2026-11-04",
       "last_change": "2026-11-04",
       "ts": 1793791835
@@ -1090,7 +1095,7 @@
       "status": "seen",
       "category": "Comunicazione / News",
       "relevance": "medium",
-      "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha segnalato la ricezione di oltre 3.000 notifiche di violazione dei dati personali nel primo semestre dell'anno. L'informazione rileva ai fini di compliance per evidenziare l'elevata frequenza dei data breach e la necessità per i titolari di mantenere efficaci procedure interne di rilevamento, gestione e notifica tempestiva ex art. 33 GDPR.",
+      "summary": "L'AEPD (Autorità spagnola per la protezione dei dati) ha comunicato di aver ricevuto oltre 3.000 notifiche di violazione dei dati personali nel primo semestre dell'anno. La notizia evidenzia l'elevato volume di incidenti gestiti e sottolinea l'importanza per i titolari di mantenere efficaci le procedure interne di rilevamento, gestione e notifica dei data breach ai sensi degli artt. 33 e 34 GDPR.",
       "first_seen": "2026-10-20",
       "last_change": "2026-10-20",
       "ts": 1792483200
@@ -1135,7 +1140,7 @@
       "status": "seen",
       "category": "Comunicazione / News",
       "relevance": "low",
-      "summary": "L'AEPD ha annunciato l'apertura della call for papers per il terzo numero della rivista scientifica 'Revista PIT' (Privacidad y Tecnología). La pubblicazione si concentrerà sull'interazione del RGPD con altre cornici normative. Per la compliance, la notizia rileva a fini conoscitivi e di approfondimento dottrinale sulle sovrapposizioni regolatorie e il diritto applicabile.",
+      "summary": "L'AEPD ha aperto la call for papers per il terzo numero della Revista PIT (Privacidad e Innovación Tecnológica), incentrato sull'interazione tra il RGPD e altri quadri normativi. L'iniziativa rileva per la compliance in quanto consente di tracciare l'orientamento dottrinale dell'Autorità spagnola sul raccordo tra la tutela dei dati personali e le restanti discipline di settore o tecnologiche.",
       "first_seen": "2026-10-15",
       "last_change": "2026-10-15",
       "ts": 1792051200
@@ -1343,9 +1348,9 @@
       "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-sennala-garantias-para-incorporar-ia-a-sistemas-videovigilancia",
       "date": "Tue, 06 Oct 2026 10:00:00 +0200",
       "status": "seen",
-      "category": "Altro",
-      "relevance": "medium",
-      "summary": "[Riassunto AI non disponibile: errore Gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}] La AEPD señala las garantías para incorporar inteligencia artificial a los sistemas de videovigilancia",
+      "category": "Comunicazione / News",
+      "relevance": "high",
+      "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha reso note le garanzie necessarie per l'integrazione dell'intelligenza artificiale nei sistemi di videosorveglianza. La comunicazione evidenzia l'impatto sulla compliance, richiamando l'obbligo di valutare i rischi per i diritti degli interessati e garantire il rispetto delle tutele previste dal GDPR nell'uso di tecnologie analitiche avanzat…",
       "first_seen": "2026-10-07",
       "last_change": "2026-10-07",
       "ts": 1791273600
@@ -1450,7 +1455,7 @@
       "status": "seen",
       "category": "Comunicazione / News",
       "relevance": "high",
-      "summary": "L'AEPD ha diffuso una comunicazione per richiamare le garanzie di compliance necessarie nell'impiego di sistemi di intelligenza artificiale per l'analisi dei CV e la selezione del personale. Il richiamo evidenzia la necessità di rispettare le tutele del GDPR in materia di trattamenti automatizzati (art. 22), trasparenza informativa, non discriminazione e l'obbligo di condurre una DPIA preventiva.",
+      "summary": "L'AEPD ha pubblicato un comunicato per richiamare le garanzie necessarie nell'uso dell'Intelligenza Artificiale per l'analisi dei curriculum vitae. L'iniziativa rileva ai fini di compliance per le implicazioni sui trattamenti automatizzati di dati personali nel reclutamento del personale, richiedendo trasparenza e rispetto dei diritti degli interessati (art. 22 GDPR).",
       "first_seen": "2026-09-26",
       "last_change": "2026-09-26",
       "ts": 1790179197
@@ -1555,7 +1560,7 @@
       "status": "seen",
       "category": "Comunicazione / News",
       "relevance": "low",
-      "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha annunciato il lancio di 'Las claves de...', un nuovo format di dialogo con esperti incentrato sulla privacy e sulle tecnologie emergenti. L'iniziativa ha finalità divulgative e di confronto professionale, consentendo ai consulenti di monitorare l'orientamento dell'Autorità sui temi tecnologici emergenti senza introdurre nuovi obblighi norma…",
+      "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha annunciato il lancio di 'Las claves de…', un nuovo format di dialogo con esperti dedicato a privacy e tecnologie emergenti. Sebbene l'iniziativa abbia prevalente carattere divulgativo, la fruizione dei contenuti consente agli auditor di monitorare l'orientamento dell'Autorità sull'impatto delle nuove tecnologie nella tutela dei dati.",
       "first_seen": "2026-09-10",
       "last_change": "2026-09-10",
       "ts": 1788854400
@@ -1600,7 +1605,7 @@
       "status": "seen",
       "category": "Comunicazione / News",
       "relevance": "low",
-      "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha annunciato la propria partecipazione alle XX Giornate STIC, con una sessione dedicata alla protezione dei dati personali. Trattandosi di un annuncio di partecipazione a un evento di settore, la notizia ha una rilevanza prevalentemente informativa e d'aggiornamento sulle attività istituzionali dell'Autorità in materia di sicurezza e privacy.",
+      "summary": "L'AEPD ha annunciato la propria partecipazione alle XX Giornate STIC, organizzando una giornata interamente dedicata alla protezione dei dati personali. L'evento si concentra sull'intersezione tra sicurezza delle informazioni e privacy. Trattandosi di una comunicazione relativa a un evento divulgativo istituzionale, non sussistono impatti diretti o immediati sugli adempimenti di compliance.",
       "first_seen": "2026-09-10",
       "last_change": "2026-09-10",
       "ts": 1788334200
