@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-13T21:13:37Z",
+  "last_run_utc": "2026-12-15T01:15:30Z",
   "sources": {
     "aepd": {
       "items": {
@@ -42,11 +42,11 @@
           "first_seen": "2026-09-26",
           "hash": "43f401f244e81dbe",
           "last_change": "2026-09-26",
-          "relevance": "medium",
+          "relevance": "high",
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'AEPD ha pubblicato una nota che richiama le garanzie da rispettare nell'uso dell'intelligenza artificiale per l'analisi dei curriculum vitae. L'intervento evidenzia l'impatto in materia di profilazione e decisioni automatizzate (Art. 22 GDPR), ricordando la necessità di garantire trasparenza, condurre una valutazione d'impatto (DPIA) e adottare misure volte a prevenire bias e discriminazioni.",
+          "summary": "L'AEPD ha pubblicato un richiamo ufficiale sulle garanzie di protezione dati da adottare nell'uso dell'Intelligenza Artificiale per l'analisi dei curricula nei processi di selezione. L'intervento rileva per la compliance in quanto l'impiego di algoritmi in ambito HR comporta elevati rischi di trattamenti automatizzati (art. 22 GDPR), imponendo la valutazione d'impatto (DPIA) e misure anti-discrim…",
           "title": "La Agencia recuerda las garantías para utilizar IA en el análisis de currículums",
           "ts": 1790179197,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/agencia-recuerda-garantias-para-utilizar-ia-en-analisis-curriculums"
@@ -94,7 +94,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha pubblicato una nuova guida rivolta alla comunità educativa, contenente oltre 100 domande e risposte. Il documento fornisce chiarimenti operativi sul trattamento dei dati personali nel settore scolastico, offrendo un orientamento pratico per l'adeguamento alle disposizioni del GDPR da parte degli istituti e dei loro fornitori.",
+          "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha pubblicato una nuova guida destinata alla comunità educativa, contenente oltre cento domande e risposte. Il documento fornisce chiarimenti operativi e indicazioni pratiche per la corretta gestione dei dati personali e l'applicazione del GDPR nel settore scolastico.",
           "title": "La AEPD publica una nueva guía para la comunidad educativa con más de un centenar de preguntas y respuestas",
           "ts": 1796029200,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-una-nueva-guia-para-la-comunidad-educativa"
@@ -110,7 +110,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'AEPD ha riaperto le iscrizioni alla rete pubblica di gruppi e progetti di ricerca dedicati alla privacy e alle tecnologie emergenti. L'iniziativa favorisce la cooperazione istituzionale e lo sviluppo di competenze su privacy by design, consentendo ai soggetti interessati di interagire con l'Autorità nel monitoraggio dell'impatto delle nuove tecnologie sulla protezione dei dati.",
+          "summary": "L'AEPD ha riaperto le iscrizioni alla Rete pubblica di gruppi e progetti di ricerca su privacy e tecnologie emergenti. L'iniziativa rileva per la compliance in quanto favorisce il confronto tra regolatore e mondo della ricerca, promuovendo la conformità al GDPR (data protection by design) fin dalle fasi di sviluppo e studio di tecnologie innovative.",
           "title": "La Agencia reabre la inscripción a la Red pública de grupos y proyectos de investigación sobre privacidad y tecnologías emergentes",
           "ts": 1784793600,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/agencia-reabre-inscripcion-red-publica-de-grupos-y-proyectos-de-investigacion"
@@ -126,7 +126,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'AEPD ha annunciato l'apertura della call for papers per il terzo numero della Revista PIT (Privacidad e Innovación Tecnológica). La pubblicazione sarà dedicata all'analisi dell'interazione tra il RGPD e altre normative. L'evento ha valore dottrinale e prospettico per comprendere l'evoluzione del quadro regolatorio e l'intersezione tra privacy e discipline di settore.",
+          "summary": "L'AEPD ha annunciato l'apertura della call for papers per il terzo numero della Revista PIT, incentrato sull'interazione tra il RGPD e altre norme. L'iniziativa mira a raccogliere contributi dottrinali e tecnici sulle sinergie e sovrapposizioni regolatorie. L'evento ha una rilevanza prevalentemente informativa e di approfondimento, senza impatto immediato sugli adempimenti operativi di compliance.",
           "title": "Abierta la convocatoria de artículos para el tercer número de la Revista PIT, que abordará la interacción del RGPD con otras normas",
           "ts": 1792051200,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/abierta-la-convocatoria-de-articulos-para-tercer-numero-revsita-pit"
@@ -174,7 +174,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'AEPD ha pubblicato una comunicazione ufficiale che evidenzia le garanzie necessarie per integrare strumenti di intelligenza artificiale nei sistemi di videosorveglianza. L'intervento rileva per la compliance GDPR in quanto definisce i requisiti di tutela dei diritti fondamentali, l'adozione di misure di sicurezza adeguate e la necessaria esecuzione di una valutazione d'impatto (DPIA).",
+          "summary": "L'AEPD ha diffuso indicazioni sulle garanzie necessarie per l'integrazione dell'intelligenza artificiale nei sistemi di videosorveglianza. La comunicazione rileva per la compliance GDPR in quanto l'uso di IA nella videosorveglianza configura un trattamento ad alto rischio, imponendo l'adozione di garanzie rafforzate, la redazione della DPIA e il rispetto rigoroso dei principi di trasparenza e min…",
           "title": "La AEPD señala las garantías para incorporar inteligencia artificial a los sistemas de videovigilancia",
           "ts": 1791273600,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-sennala-garantias-para-incorporar-ia-a-sistemas-videovigilancia"
@@ -190,7 +190,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'Autorità Garante spagnola (AEPD) ha annunciato la diretta streaming del secondo episodio della serie divulgativa \"Las claves\", focalizzato sul funzionamento degli algoritmi e sui processi decisionali. L'evento rileva per la compliance GDPR in quanto approfondisce i temi della trasparenza e delle decisioni automatizzate di cui all'art. 22 GDPR.",
+          "summary": "L'AEPD ha annunciato il secondo episodio della serie 'Las claves', una sessione in diretta streaming incentrata sul funzionamento e sui processi decisionali degli algoritmi. L'iniziativa ha carattere divulgativo sulle tematiche relative alle decisioni automatizzate e all'IA, fornendo spunti utili alla compliance aziendale in materia di trasparenza e DPIA.",
           "title": "¿Cómo decide un algoritmo? Te invitamos a conectarte en directo al segundo episodio de Las claves",
           "ts": 1793791835,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/como-decide-un-algoritmo-te-invitamos-al-segundo-episodio-de-las-claves"
@@ -222,7 +222,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "Francisco Pérez Bes, Adjunto dell'AEPD, è stato eletto membro del Bureau della Convenzione 108 del Consiglio d'Europa, trattato internazionale di riferimento per la protezione dei dati. Trattandosi di una notizia relativa a nomine istituzionali, l'evento ha valore prevalentemente informativo e non comporta impatti operativi diretti o immediati sugli adempimenti di compliance GDPR.",
+          "summary": "Il Vicepresidente dell'Autorità spagnola per la protezione dei dati (AEPD), Francisco Pérez Bes, è stato eletto membro dell'Ufficio di Presidenza (Mesa) del Convenio 108 del Consiglio d'Europa. La nomina rafforza la presenza dell'AEPD nei forum di governance internazionale della data protection, pur non generando impatti diretti sugli obblighi di compliance operativa delle organizzazioni.",
           "title": "El adjunto de la AEPD, Francisco Pérez Bes, elegido miembro de la Mesa del Convenio 108, el tratado internacional de referencia en protección de datos",
           "ts": 1795175158,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/adjunto-de-aepd-francisco-perez-bes-elegido-miembro-mesa-convenio-108"
@@ -270,7 +270,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha annunciato il lancio di 'Las claves de...', un nuovo formato di dialogo con specialisti focalizzato su privacy e tecnologie emergenti. L'iniziativa rileva ai fini della compliance come canale informativo per monitorare gli orientamenti e l'approccio dell'Autorità sulle sfide delle tecnologie emergenti.",
+          "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha lanciato 'Las claves de...', un nuovo format di dialogo con esperti incentrato su privacy e tecnologie emergenti. L'iniziativa offre spunti di analisi sulle sfide tecnologiche e sull'evoluzione degli orientamenti dell'Autorità, utili per contestualizzare la valutazione d'impatto e i rischi di compliance sulle nuove tecnologie.",
           "title": "La AEPD estrena ‘Las claves de…’, un nuevo formato de diálogo con especialistas sobre privacidad y tecnologías emergentes",
           "ts": 1788854400,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-estrena-las-claves-de-un-nuevo-formato-de-dialogo-con-especialistas"
@@ -286,7 +286,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'AEPD ha archiviato le proprie indagini nei confronti di TikTok a seguito della denuncia presentata dal Ministerio Fiscal dinanzi all'autorità giudiziaria. La decisione è rilevante per la compliance in quanto evidenzia la sospensione o l'archiviazione dei procedimenti amministrativi di protezione dati in presenza di un'azione giudiziaria sui medesimi fatti.",
+          "summary": "L'AEPD ha disposto l'archiviazione dei procedimenti avviati nei confronti di TikTok a seguito della denuncia presentata dal Ministerio Fiscal dinanzi all'autorità giudiziaria. La decisione evidenzia la gestione della pregiudizialità giudiziaria, che comporta la sospensione o l'archiviazione delle azioni amministrative dell'Autorità di controllo in presenza di un procedimento penale/giudiziario pe…",
           "title": "La AEPD archiva sus actuaciones sobre TikTok tras la denuncia del Ministerio Fiscal ante el juzgado",
           "ts": 1794825044,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-archiva-sus-actuaciones-sobre-tiktok-tras--ministerio-fiscal"
@@ -302,7 +302,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'AEPD ha diffuso una nota informativa segnalando la ricezione di oltre 3.000 notifiche di data breach nel primo semestre dell'anno. Il dato evidenzia l'elevata attenzione dell'Autorità sulla gestione degli incidenti di sicurezza e la necessità per i titolari del trattamento di garantire procedure efficaci di rilevamento e notifica tempestiva ai sensi dell'art. 33 del GDPR.",
+          "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha reso noto di aver ricevuto oltre 3.000 notifiche di violazione dei dati personali (data breach) nel corso del primo semestre dell'anno. Il dato evidenzia l'elevato volume di incidenti di sicurezza registrati e sottolinea la necessità per le organizzazioni di presidiare le procedure di incident response e notifica ex art. 33 GDPR.",
           "title": "La AEPD recibe más de 3.000 notificaciones de brechas de datos personales en el primer semestre del año",
           "ts": 1792483200,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-aepd-recibe-mas-de-3.000-notificaciones-de-brechas-de"
@@ -334,7 +334,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha annunciato la propria partecipazione alle XX Giornate STIC con una sessione interamente dedicata alla tutela dei dati personali. Trattandosi dell'annuncio relativo a un evento istituzionale, l'iniziativa ha natura prevalentemente informativa e non comporta impatti operativi diretti né specifici obblighi di compliance per i titolari del trat…",
+          "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha annunciato la propria partecipazione alle XX Giornate STIC con una giornata dedicata alla protezione dei dati. Trattandosi dell'annuncio di un evento istituzionale, non si rilevano impatti diretti immediati sugli adempimenti operativi di compliance, fermo restando l'interesse per il monitoraggio delle priorità dell'Autorità.",
           "title": "La AEPD participará en las XX Jornadas STIC con una jornada dedicada a la protección de datos",
           "ts": 1788334200,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-participara-xx-jornadas-stic"
@@ -350,7 +350,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) è stata insignita del 'Premio por la labor en Ciberdefensa' nell'ambito dei Premi Escudo Digital. La notizia evidenzia l'impegno dell'Autorità nei temi della cibersicurezza, ma costituisce una semplice comunicazione istituzionale priva di impatti diretti o nuovi obblighi normativi in materia di compliance GDPR per i titolari del trattamento.",
+          "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha ricevuto il premio 'Premio por la labor en Ciberdefensa' nell'ambito dei Premi Escudo Digital. La notizia riguarda un riconoscimento istituzionale per l'operato dell'Autorità nel campo della ciberdifesa, senza tuttavia introdurre modifiche normative, orientamenti applicativi o nuovi obblighi di compliance GDPR per le organizzazioni.",
           "title": "La AEPD, galardonada con el ‘Premio por la labor en Ciberdefensa’ en los Premios Escudo Digital",
           "ts": 1795688545,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-galardonada-con-premio-por-la-labor-en-ciberdefensa"
@@ -382,7 +382,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'Autorità garante spagnola (AEPD) ha pubblicato il documento 'Lo statuto del responsabile della protezione dei dati', contenente orientamenti su indipendenza, garanzie organizzative e prevenzione dei conflitti di interesse del DPO. La pubblicazione fornisce parametri utili agli auditor per valutare il corretto posizionamento del DPO all'interno dell'organizzazione aziendale.",
+          "summary": "L'Autorità per la protezione dei dati spagnola (AEPD) ha pubblicato lo 'Statuto del responsabile della protezione dei dati', contenente orientamenti su indipendenza, garanzie organizzative e prevenzione dei conflitti di interesse. Il documento costituisce un riferimento di compliance per valutare la corretta integrazione e operatività del DPO all'interno delle organizzazioni ai sensi del GDPR.",
           "title": "La AEPD publica ‘El estatuto del delegado de protección de datos’, con orientaciones sobre independencia, garantías organizativas y conflictos de intereses",
           "ts": 1795078800,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-el-estatuto-del-delegado-proteccion-datos-independencia-garantias"
@@ -410,11 +410,11 @@
           "first_seen": "2026-11-26",
           "hash": "1d94ab77109fda69",
           "last_change": "2026-11-26",
-          "relevance": "medium",
+          "relevance": "low",
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'AEPD e la sua Rete di gruppi di ricerca hanno sottoscritto una dichiarazione congiunta che stabilisce le priorità per la ricerca in materia di privacy e nuove tecnologie. La notizia rileva per la compliance poiché indica i trend tecnologici e i potenziali rischi su cui si concentrerà l'attenzione dell'Autorità di controllo, utili per l'aggiornamento delle valutazioni d'impatto (DPIA).",
+          "summary": "L'AEPD e la sua rete di gruppi di ricerca hanno sottoscritto una dichiarazione congiunta che definisce le priorità di ricerca su privacy e nuove tecnologie. L'iniziativa è rilevante per la compliance in quanto evidenzia i futuri trend di analisi e i possibili ambiti di attenzione regolatoria legati all'impatto delle tecnologie emergenti sulla protezione dei dati personali.",
           "title": "La AEPD y su Red de grupos de investigación suscriben una declaración con las prioridades para investigar en privacidad y nuevas tecnologías",
           "ts": 1795683600,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-y-su-red-de-grupos-de-investigacion-suscriben-declaracion-privacidad"
@@ -430,7 +430,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'AEPD ha tenuto una sessione dedicata nell'ambito delle Giornate STIC, focalizzata sull'intersezione tra cibersicurezza e protezione dei dati personali. L'evento sottolinea la rilevanza del raccordo tra sicurezza informatica e adempimenti GDPR, pur trattandosi di un'iniziativa istituzionale di carattere promozionale e informativo senza impatto normativo diretto.",
+          "summary": "L'AEPD ha annunciato la propria partecipazione con uno spazio dedicato alle Jornadas STIC, focalizzato sulla convergenza tra cibersicurezza e protezione dei dati personali. Trattandosi della segnalazione di un evento istituzionale, la notizia ha carattere prevalentemente informativo e sottolinea la crescente attenzione dell'Autorità verso la sicurezza delle informazioni e l'Art. 32 GDPR.",
           "title": "La AEPD celebra su primera jornada con espacio propio en las Jornadas STIC, dedicada a la ciberseguridad y la protección de datos",
           "ts": 1795525393,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-celebra-primera-jornada-con-espacio-propio-jornadas-stic"
