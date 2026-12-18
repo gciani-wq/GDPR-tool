@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-17T12:45:20Z",
+  "last_run_utc": "2026-12-18T12:23:45Z",
   "sources": {
     "aepd": {
       "items": {
@@ -46,7 +46,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'AEPD ha pubblicato una nota informativa per ricordare le garanzie di protezione dati necessarie nell'impiego dell'intelligenza artificiale per l'analisi dei CV. L'intervento è rilevante per la compliance dei processi HR, richiedendo attenzione ai trattamenti automatizzati (art. 22 GDPR), al rispetto del principio di trasparenza e alla corretta valutazione dei rischi sui diritti dei candidati.",
+          "summary": "L'AEPD ha richiamato l'attenzione sulle garanzie necessarie per l'uso di sistemi di intelligenza artificiale nell'analisi dei CV e nei processi di selezione del personale. Il richiamo sottolinea la necessità di garantire conformità al GDPR, focalizzandosi su trasparenza, correttezza algoritmica, non discriminazione e sulla previa esecuzione della valutazione d'impatto (DPIA).",
           "title": "La Agencia recuerda las garantías para utilizar IA en el análisis de currículums",
           "ts": 1790179197,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/agencia-recuerda-garantias-para-utilizar-ia-en-analisis-curriculums"
@@ -94,7 +94,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha pubblicato una nuova guida per la comunità educativa contenente oltre 100 domande e risposte. Il documento fornisce chiarimenti pratici sull'applicazione del GDPR nel settore scolastico, offrendo un supporto operativo per la conformità di istituti formativi e relativi responsabili del trattamento.",
+          "summary": "L'AEPD ha pubblicato una nuova guida indirizzata alla comunità educativa, strutturata con oltre cento domande e risposte. Il documento fornisce chiarimenti tecnici sull'applicazione della normativa in materia di protezione dati nel contesto scolastico e formativo, rappresentando un riferimento di compliance per le istituzioni del settore e i relativi responsabili del trattamento.",
           "title": "La AEPD publica una nueva guía para la comunidad educativa con más de un centenar de preguntas y respuestas",
           "ts": 1796029200,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-una-nueva-guia-para-la-comunidad-educativa"
@@ -126,7 +126,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'AEPD ha aperto la call for papers per il terzo numero della Revista PIT, focalizzato sull'interazione tra il RGPD e altre normative settoriali. L'iniziativa ha un interesse indiretto per la compliance, offrendo futuri spunti interpretativi sull'applicazione del GDPR in combinato disposto con i nuovi quadri regolamentari europei e nazionali.",
+          "summary": "L'AEPD ha aperto la call for papers per il terzo numero della Revista PIT (Privacidad e Innovación Tecnológica), incentrato sull'interazione del RGPD con altre normative. L'iniziativa è rilevante per la compliance in quanto offrirà spunti dottrinali sull'applicazione coordinata della normativa sulla protezione dei dati con altri quadri regolatori.",
           "title": "Abierta la convocatoria de artículos para el tercer número de la Revista PIT, que abordará la interacción del RGPD con otras normas",
           "ts": 1792051200,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/abierta-la-convocatoria-de-articulos-para-tercer-numero-revsita-pit"
@@ -163,6 +163,22 @@
           "ts": 1780902900,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-unas-orientaciones-sobre-uso-videocamaras-hogar"
         },
+        "aepd:2f6e8852-694c-403d-ad83-754787ecaa54": {
+          "ai_ok": true,
+          "category": "Comunicazione / News",
+          "date": "Fri, 18 Dec 2026 10:30:30 +0100",
+          "first_seen": "2026-12-18",
+          "hash": "d1b69b5468ac7aac",
+          "last_change": "2026-12-18",
+          "relevance": "low",
+          "source_id": "aepd",
+          "source_label": "AEPD (Spagna)",
+          "status": "new",
+          "summary": "L'AEPD ha condiviso con i giudici ucraini la propria esperienza sull'applicazione della normativa europea in materia di protezione dei dati. L'iniziativa rientra nel programma formativo per magistrati 'Dati personali: uso, protezione e responsabilità', organizzato con il supporto del Consiglio d'Europa e dell'OSCE. Trattandosi di un evento formativo, l'impatto sulla compliance diretta è ridotto.",
+          "title": "La AEPD comparte con jueces ucranianos su experiencia en la aplicación de la normativa europea de protección de datos",
+          "ts": 1797586230,
+          "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-comparte-con-jueces-ucranianos-experiencia-aplicacion-normativa-europea-protecion-datos"
+        },
         "aepd:35d8717b-1c45-4fc8-a2cb-9387de7e04c9": {
           "ai_ok": true,
           "category": "Comunicazione / News",
@@ -174,7 +190,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'AEPD ha pubblicato indicazioni sulle garanzie necessarie per integrare l'intelligenza artificiale nei sistemi di videosorveglianza. L'intervento è di rilevante impatto per la compliance GDPR, richiamando la necessità di implementare misure di privacy by design, valutazioni d'impatto (DPIA) e un'adeguata gestione dei rischi associati all'analisi automatizzata delle immagini.",
+          "summary": "L'autorità spagnola per la protezione dei dati (AEPD) ha pubblicato le garanzie necessarie per l'integrazione dell'intelligenza artificiale nei sistemi di videosorveglianza. L'intervento rileva per la compliance GDPR, evidenziando la necessità di valutare i rischi e adottare tutele adeguate per la tutela dei diritti degli interessati nell'impiego di analisi avanzate o IA applicata alle immagini.",
           "title": "La AEPD señala las garantías para incorporar inteligencia artificial a los sistemas de videovigilancia",
           "ts": 1791273600,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-sennala-garantias-para-incorporar-ia-a-sistemas-videovigilancia"
@@ -190,7 +206,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'AEPD ha annunciato la diretta streaming del secondo episodio della serie 'Las claves', focalizzato sul funzionamento e sui processi decisionali degli algoritmi. L'evento ha carattere prevalentemente divulgativo ed è volto a chiarire le dinamiche dei sistemi automatizzati; non introduce nuovi obblighi normativi immediati ma rispecchia la crescente attenzione dell'Autorità verso la trasparenza de…",
+          "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha pubblicato un invito a seguire in diretta il secondo episodio della serie 'Las claves', incentrato sul funzionamento dei processi decisionali algoritmici. L'evento diffonde indicazioni pratiche e divulgative sul tema dell'intelligenza artificiale e del trattamento automatizzato dei dati personali ex art. 22 GDPR.",
           "title": "¿Cómo decide un algoritmo? Te invitamos a conectarte en directo al segundo episodio de Las claves",
           "ts": 1793791835,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/como-decide-un-algoritmo-te-invitamos-al-segundo-episodio-de-las-claves"
@@ -222,7 +238,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "Il Vice Direttore dell'AEPD, Francisco Pérez Bes, è stato eletto membro del Bureau del Convenio 108 del Consiglio d'Europa. La notizia ha rilevanza prevalentemente istituzionale nell'ambito della cooperazione internazionale sulla protezione dei dati, senza generare impatti operativi diretti o obblighi immediati di compliance GDPR per titolari e responsabili del trattamento.",
+          "summary": "L'aggiunto della Presidenza dell'AEPD, Francisco Pérez Bes, è stato eletto membro dell'Ufficio di Presidenza del Convenzione 108 del Consiglio d'Europa. L'evento riguarda la governance internazionale della protezione dati; pur non imponendo diretti obblighi di compliance per i titolari, rileva ai fini del monitoraggio dell'evoluzione degli standard globali di privacy.",
           "title": "El adjunto de la AEPD, Francisco Pérez Bes, elegido miembro de la Mesa del Convenio 108, el tratado internacional de referencia en protección de datos",
           "ts": 1795175158,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/adjunto-de-aepd-francisco-perez-bes-elegido-miembro-mesa-convenio-108"
@@ -254,7 +270,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha richiamato la necessità di rafforzare le misure di sicurezza tecniche e organizzative a fronte del costante incremento delle violazioni di dati personali. La comunicazione rileva per gli auditor in quanto evidenzia l'urgenza di riesaminare l'adeguatezza delle misure di protezione e l'analisi dei rischi ai sensi dell'art. 32 GDPR.",
+          "summary": "L'AEPD ha pubblicato una nota d'avviso per richiamare titolari e responsabili del trattamento sulla necessità di rafforzare le misure di sicurezza tecniche e organizzative (art. 32 GDPR), a fronte di un incremento dei casi di data breach registrati. Il richiamo evidenzia l'importanza di riesaminare continuamente i rischi per prevenire violazioni dei dati e garantire la conformità normativa.",
           "title": "La AEPD recuerda la necesidad de reforzar las medidas de seguridad ante el incremento de brechas de datos personales",
           "ts": 1797347563,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-recuerda-necesidad-reforzar-medidas-seguridad-ante-incremento-brechas-datos-personales"
@@ -302,7 +318,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'AEPD ha archiviato le proprie attività istruttorie nei confronti di TikTok a seguito della denuncia presentata dal Ministerio Fiscal dinanzi all'autorità giudiziaria. L'atto rileva per la compliance in quanto illustra l'interruzione o sospensione dell'azione sanzionatoria amministrativa da parte dell'Autorità Garante in presenza di un concomitante procedimento giudiziario sui medesimi fatti.",
+          "summary": "L'Autorità Garante spagnola (AEPD) ha archiviato le proprie azioni ispettive/procedimenti nei confronti di TikTok a seguito della presentazione di una denuncia da parte del Ministero Fiscal dinanzi all'autorità giudiziaria. Il caso evidenzia l'interazione tra azioni giudiziarie ed esaurimento o sospensione dei procedimenti amministrativi di controllo in ambito GDPR.",
           "title": "La AEPD archiva sus actuaciones sobre TikTok tras la denuncia del Ministerio Fiscal ante el juzgado",
           "ts": 1794825044,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-archiva-sus-actuaciones-sobre-tiktok-tras--ministerio-fiscal"
@@ -318,7 +334,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha comunicato di aver ricevuto oltre 3.000 notifiche di violazione dei dati personali nel primo semestre dell'anno. Il dato evidenzia l'elevata frequenza degli incidenti di sicurezza e sottolinea l'importanza per i titolari di disporre di efficaci procedure di rilevamento e notifica tempestiva delle violazioni ai sensi dell'art. 33 GDPR.",
+          "summary": "L'AEPD ha reso noto di aver ricevuto oltre 3.000 notifiche di data breach nel primo semestre dell'anno. La notizia evidenzia la costante frequenza delle violazioni dei dati personali e sottolinea l'importanza per i titolari di mantenere efficaci procedure aziendali di incident response e adempiere tempestivamente agli obblighi di notifica previsti dall'art. 33 del GDPR.",
           "title": "La AEPD recibe más de 3.000 notificaciones de brechas de datos personales en el primer semestre del año",
           "ts": 1792483200,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-aepd-recibe-mas-de-3.000-notificaciones-de-brechas-de"
@@ -382,7 +398,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) è stata insignita del 'Premio por la labor en Ciberdefensa' nell'ambito dei Premi Escudo Digital. Si tratta di una notizia istituzionale che riconosce l'operato dell'Autorità in materia di cibersicurezza, senza introdurre nuovi obblighi o impatti diretti sulle procedure di compliance GDPR per le organizzazioni.",
+          "summary": "L'AEPD ha ricevuto il 'Premio por la labor en Ciberdefensa' nell'ambito dei Premios Escudo Digital per il suo impegno nella cybersicurezza. Si tratta di una notizia istituzionale che conferma l'attenzione dell'Autorità verso la sicurezza informatica, pur non introducendo nuovi obblighi diretti di compliance o modifiche normative per i titolari del trattamento.",
           "title": "La AEPD, galardonada con el ‘Premio por la labor en Ciberdefensa’ en los Premios Escudo Digital",
           "ts": 1795688545,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-galardonada-con-premio-por-la-labor-en-ciberdefensa"
@@ -404,17 +420,17 @@
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-agencia-promueve-ante-las-autoridades-europeas-proteccion-estudie-ia"
         },
         "aepd:7626740d-acad-4985-a7d3-757fa7301676": {
-          "ai_ok": true,
-          "category": "Linee guida",
+          "ai_ok": false,
+          "category": "Altro",
           "date": "Thu, 19 Nov 2026 10:00:00 +0100",
           "first_seen": "2026-11-19",
           "hash": "f5aca2b24badf2c4",
           "last_change": "2026-11-19",
-          "relevance": "high",
+          "relevance": "medium",
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha pubblicato il documento 'Lo statuto del responsabile della protezione dei dati', fornendo orientamenti su indipendenza, garanzie organizzative e gestione dei conflitti di interesse del DPO. Il testo offre indicazioni essenziali per verificare il corretto assetto organizzativo e l'autonomia del DPO ai sensi del GDPR.",
+          "summary": "[Riassunto AI non disponibile: errore Gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelangu",
           "title": "La AEPD publica ‘El estatuto del delegado de protección de datos’, con orientaciones sobre independencia, garantías organizativas y conflictos de intereses",
           "ts": 1795078800,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-el-estatuto-del-delegado-proteccion-datos-independencia-garantias"
@@ -442,11 +458,11 @@
           "first_seen": "2026-11-26",
           "hash": "1d94ab77109fda69",
           "last_change": "2026-11-26",
-          "relevance": "low",
+          "relevance": "medium",
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'AEPD e la propria Rete di gruppi di ricerca hanno sottoscritto una dichiarazione congiunta che individua le priorità di ricerca in materia di privacy e nuove tecnologie. L'iniziativa rileva ai fini della compliance in quanto traccia le direttrici di analisi sui rischi emergenti legati all'innovazione tecnologica, orientando le future valutazioni di impatto e l'applicazione della privacy by desi…",
+          "summary": "L'AEPD e la sua rete di gruppi di ricerca hanno sottoscritto una dichiarazione congiunta definendo le priorità di ricerca in materia di privacy e nuove tecnologie. L'iniziativa è rilevante per la compliance in quanto delinea le sfide tecnologiche emergenti e i futuri orientamenti dell'Autorità, utili per orientare le analisi dei rischi legate all'adozione di nuove tecnologie.",
           "title": "La AEPD y su Red de grupos de investigación suscriben una declaración con las prioridades para investigar en privacidad y nuevas tecnologías",
           "ts": 1795683600,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-y-su-red-de-grupos-de-investigacion-suscriben-declaracion-privacidad"
@@ -462,7 +478,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'AEPD ha annunciato la propria partecipazione alle Giornate STIC con una giornata interamente dedicata alla convergenza tra cybersicurezza e protezione dei dati. Trattandosi di una notizia relativa a un evento istituzionale e divulgativo, non si registrano modifiche normative immediate o nuovi obblighi di compliance, ma si ribadisce l'attenzione dell'Autorità sui profili di sicurezza dei trattam…",
+          "summary": "L'AEPD ha organizzato una sessione dedicata nell'ambito delle Giornate STIC, focalizzata sull'integrazione tra cibersicurezza e protezione dei dati personali. L'iniziativa sottolinea la rilevanza strategica della sicurezza delle informazioni ai fini della compliance GDPR, pur trattandosi di una comunicazione a carattere prevalentemente istituzionale e informativo.",
           "title": "La AEPD celebra su primera jornada con espacio propio en las Jornadas STIC, dedicada a la ciberseguridad y la protección de datos",
           "ts": 1795525393,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-celebra-primera-jornada-con-espacio-propio-jornadas-stic"
@@ -484,16 +500,17 @@
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-agencia-recibio-mas-de-30.000-reclamaciones-en-2025-un-64-mas"
         },
         "aepd:839ce6b5-f7e3-462f-89fe-6444e573e223": {
-          "category": "Linee guida",
+          "ai_ok": false,
+          "category": "Altro",
           "date": "Thu, 03 Dec 2026 10:00:00 +0100",
           "first_seen": "2026-12-06",
           "hash": "a32189c1043ef36d",
           "last_change": "2026-12-06",
-          "relevance": "high",
+          "relevance": "medium",
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha pubblicato una nuova guida relativa al trattamento dei dati biometrici per il controllo degli accessi alle strutture. La pubblicazione impatta sulla compliance aziendale richiedendo un riesame delle basi giuridiche e delle misure di sicurezza adottate per i sistemi di rilevazione biometrica ai sensi dell'art. 9 GDPR.",
+          "summary": "[Riassunto AI non disponibile: errore Gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelangu",
           "title": "La AEPD publica una nueva guía sobre el tratamiento de datos biométricos para controlar el acceso a instalaciones",
           "ts": 1796288400,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-nueva-guia-trataimento-datos-biometricos-controlar-acceso-instalaciones"
@@ -531,6 +548,7 @@
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/red-iberoamericana-actualiza-marco-comun-privacidad"
         },
         "aepd:924a55eb-a3ec-40fe-a875-8264de291311": {
+          "ai_ok": true,
           "category": "Comunicazione / News",
           "date": "Wed, 11 Nov 2026 13:44:12 +0100",
           "first_seen": "2026-11-11",
@@ -540,7 +558,7 @@
           "source_id": "aepd",
           "source_label": "AEPD (Spagna)",
           "status": "seen",
-          "summary": "L'AEPD ha pubblicato un comunicato relativo alla diffusione di contenuti di abuso sessuale minorile sulla piattaforma TikTok. La vicenda rileva per la compliance GDPR con riferimento alle garanzie rafforzate a tutela dei minori, alla gestione dei rischi per i diritti fondamentali e alla responsabilità dei fornitori di servizi digitali nel contrasto a illeciti gravi.",
+          "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha pubblicato una nota di stampa in merito alla diffusione di contenuti di abuso sessuale infantile sulla piattaforma TikTok. L'intervento richiama l'attenzione dei consulenti di compliance sulla tutela dei minori, la valutazione dei rischi di trattamento e l'adeguatezza delle misure di sicurezza e moderazione adottate dalle piattaforme.",
           "title": "La Agencia Española de Protección de Datos ante la difusión en TikTok de contenidos de abuso sexual infantil",
           "ts": 1794401052,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/agencia-espanola-de-proteccion-de-datos-ante-la-difusion-tiktok-abuso-sexual-infantil"
@@ -683,6 +701,22 @@
           "title": "La Red Iberoamericana de Protección de Datos aprueba unos Estándares internacionales pioneros sobre inteligencia artificial y protección de datos personales",
           "ts": 1794474600,
           "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-red-iberoamericana-de-proteccion-de-datos-aprueba-unos"
+        },
+        "aepd:b64e4194-6680-475e-9340-dcd16ce5e0ab": {
+          "ai_ok": true,
+          "category": "Comunicazione / News",
+          "date": "Thu, 17 Dec 2026 09:38:46 +0100",
+          "first_seen": "2026-12-18",
+          "hash": "9060e10547dffc29",
+          "last_change": "2026-12-18",
+          "relevance": "medium",
+          "source_id": "aepd",
+          "source_label": "AEPD (Spagna)",
+          "status": "new",
+          "summary": "La Red Iberoamericana de Protección de Datos ha integrato l'Intelligenza Artificiale nella propria denominazione (RIPD-IA). L'AEPD co-guiderà con il Brasile un gruppo di lavoro focalizzato su sperimentazione regolatoria, sandbox e innovazione in materia di IA. La novità rileva per l'evoluzione della cooperazione internazionale e delle iniziative di governance sulle tecnologie emergenti.",
+          "title": "La Red Iberoamericana de Protección de Datos incorpora la inteligencia artificial a su denominación y abre una nueva etapa de cooperación internacional",
+          "ts": 1797496726,
+          "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/ripd-incorpora-inteligencia-artificial-a-su-denominacion-y-abre-nueva-etapa-cooperacion-internacional"
         },
         "aepd:c0a87ad3-77db-48ff-943a-83518ea7b40d": {
           "category": "Linee guida",
@@ -1261,6 +1295,22 @@
           "ts": 1791460800,
           "url": "https://www.edpb.europa.eu/news/dutch-dpa-fines-uber-eur-824-990-000-for-unlawful-automated-decision-making-and-insufficient_en"
         },
+        "edpb:bd0ad699-aa60-4ee7-9f70-1db729f553d7": {
+          "ai_ok": true,
+          "category": "Comunicazione / News",
+          "date": "Fri, 18 Dec 2026 12:00:00 +0000",
+          "first_seen": "2026-12-18",
+          "hash": "70afa1339b9b1954",
+          "last_change": "2026-12-18",
+          "relevance": "low",
+          "source_id": "edpb",
+          "source_label": "EDPB (UE)",
+          "status": "new",
+          "summary": "Messaggio di fine anno della Presidente EDPB, Anu Talus, sull'applicazione del GDPR e l'enforcement transfrontaliero. Evidenziati il supporto alle PMI, le linee guida emesse (web scraping, IA generativa, blockchain, smart glasses) e la conferma da parte del Tribunale UE della competenza dell'EDPB ad ordinare misure vincolanti a livello paneuropeo in specifiche circostanze.",
+          "title": "End of year message from EDPB Chair Anu Talus",
+          "ts": 1797595200,
+          "url": "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en"
+        },
         "edpb:c3539b51-1075-4bab-ba0f-c9332897135c": {
           "category": "Altro",
           "date": "Thu, 08 Oct 2026 12:00:00 +0000",
@@ -1291,6 +1341,22 @@
           "ts": 1790164800,
           "url": "https://www.edpb.europa.eu/news/the-irish-data-protection-commission-fines-google-403-000-000-eur-following-inquiry_en"
         },
+        "edpb:c5d4e808-76ba-426f-9582-aa217f979666": {
+          "ai_ok": true,
+          "category": "Provvedimento sanzionatorio",
+          "date": "Thu, 17 Dec 2026 12:00:00 +0000",
+          "first_seen": "2026-12-18",
+          "hash": "5b665d9e1b83dd43",
+          "last_change": "2026-12-18",
+          "relevance": "high",
+          "source_id": "edpb",
+          "source_label": "EDPB (UE)",
+          "status": "new",
+          "summary": "L'Autorità garante polacca ha sanzionato DPD Poland Ltd. per violazioni del GDPR: mancata stipula di contratti ex Art. 28 con i vettori esterni, autorizzazioni al trattamento (Art. 29) generate automaticamente via test online ritenute non valide e assenza di adeguate politiche interne (Art. 24.2). La decisione sottolinea l'importanza di monitorare i responsabili e la catena di autorizzazione.",
+          "title": "Polish DPA fines courier company EUR 2 728 232 for GDPR breach",
+          "ts": 1797508800,
+          "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-courier-company-eur-2-728-232-for-gdpr-breach_en"
+        },
         "edpb:cbaa893d-5594-4fdc-9ba0-84bc73d39a4c": {
           "category": "Provvedimento sanzionatorio",
           "date": "Wed, 18 Nov 2026 12:00:00 +0000",
@@ -1306,6 +1372,22 @@
           "ts": 1795003200,
           "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-radiology-centre-and-it-provider-a-combined-eur-28-000-for-exposing-patient_en"
         },
+        "edpb:d070083a-d931-4cc0-badc-69c6ee70e8a0": {
+          "ai_ok": true,
+          "category": "Provvedimento sanzionatorio",
+          "date": "Thu, 17 Dec 2026 12:00:00 +0000",
+          "first_seen": "2026-12-18",
+          "hash": "75ed05b74b59bc42",
+          "last_change": "2026-12-18",
+          "relevance": "high",
+          "source_id": "edpb",
+          "source_label": "EDPB (UE)",
+          "status": "new",
+          "summary": "L'Autorità polacca ha sanzionato Restaurant Partner Polska (Glovo) per € 1.404.000 (artt. 5 e 6 GDPR). L'azienda richiedeva la scansione del documento d'identità agli utenti in caso di sospetta frode fondandosi sul legittimo interesse (art. 6(1)(f)). Il caso evidenzia l'impatto critico sulla compliance in merito all'idoneità della base giuridica e alla minimizzazione dei dati.",
+          "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+          "ts": 1797508800,
+          "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en"
+        },
         "edpb:dd0bc6ba-200c-4428-b218-86fb61a6eaba": {
           "category": "Comunicazione / News",
           "date": "Thu, 19 Nov 2026 12:00:00 +0000",
@@ -1320,6 +1402,22 @@
           "title": "EDPB and DPAs from countries and organisation with EU adequacy decision take stock of progress and set 2027 priorities",
           "ts": 1795089600,
           "url": "https://www.edpb.europa.eu/news/edpb-and-dpas-from-countries-and-organisation-with-eu-adequacy-decision-take-stock-of-progress_en"
+        },
+        "edpb:dd456e10-84bb-4aa6-b9ab-0aa62fda6a63": {
+          "ai_ok": true,
+          "category": "Provvedimento sanzionatorio",
+          "date": "Thu, 17 Dec 2026 12:00:00 +0000",
+          "first_seen": "2026-12-18",
+          "hash": "eef910cf4bcfbf65",
+          "last_change": "2026-12-18",
+          "relevance": "high",
+          "source_id": "edpb",
+          "source_label": "EDPB (UE)",
+          "status": "new",
+          "summary": "L'Autorità polacca per la protezione dei dati ha sanzionato la Fondazione Lumus per 5.220 EUR per violazione degli artt. 33, 34, 37 e 38 GDPR. L'ente ha divulgato indebitamente dati personali e sanitari di 29 soggetti e omesso la notifica del data breach, unitamente a inadempienze sulla designazione e sul ruolo del DPO. Il caso rileva per la gestione degli incidenti e la governance del DPO.",
+          "title": "Polish DPA fines Lumus Foundation EUR 5 220 for breach notification and DPO failures",
+          "ts": 1797508800,
+          "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-lumus-foundation-eur-5-220-for-breach-notification-and-dpo-failures_en"
         },
         "edpb:e74f371e-44b8-4614-a3bb-ff68e56590e9": {
           "category": "Altro",
@@ -1365,6 +1463,22 @@
           "title": "Hellenic DPA fines Teleperformance Greece EUR 100 000 for GDPR breaches",
           "ts": 1795608000,
           "url": "https://www.edpb.europa.eu/news/hellenic-dpa-fines-teleperformance-greece-eur-100-000-for-gdpr-breaches_en"
+        },
+        "edpb:f382646d-ac7c-41f5-907d-e1233e8cdcac": {
+          "ai_ok": true,
+          "category": "Provvedimento sanzionatorio",
+          "date": "Thu, 17 Dec 2026 12:00:00 +0000",
+          "first_seen": "2026-12-18",
+          "hash": "696f30b677e68bed",
+          "last_change": "2026-12-18",
+          "relevance": "medium",
+          "source_id": "edpb",
+          "source_label": "EDPB (UE)",
+          "status": "new",
+          "summary": "L'Autorità Garante polacca ha sanzionato un condominio per 1.155 EUR per omessa notifica di un data breach (Art. 33 GDPR), derivante dalla diffusione non autorizzata di dati contabili di un singolo residente. L'Autorità ha chiarito che l'obbligo di notifica sussiste anche per un singolo interessato e che i rischi per i diritti e le libertà non devono necessariamente concretizzarsi per far scattar…",
+          "title": "Polish DPA fines housing community EUR 1 155 for failing to notify data breach",
+          "ts": 1797508800,
+          "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en"
         },
         "edpb:f3b54281-c7c0-4e72-949b-5681fc373458": {
           "category": "Linee guida",
