@@ -1,20 +1,20 @@
 {
-  "generated_utc": "2026-12-21T14:48:05Z",
+  "generated_utc": "2026-12-23T13:29:27Z",
   "stats": {
-    "total_items": 141,
-    "changes_7d": 15,
-    "changes_30d": 36,
+    "total_items": 142,
+    "changes_7d": 16,
+    "changes_30d": 37,
     "sources_count": 4,
     "by_source": {
       "AEPD (Spagna)": 56,
-      "Garante Privacy — Comunicati stampa (Italia)": 25,
+      "Garante Privacy — Comunicati stampa (Italia)": 26,
       "Garante Privacy — Newsletter (Italia)": 18,
       "EDPB (UE)": 42
     },
     "by_relevance": {
-      "high": 25,
-      "medium": 83,
-      "low": 33
+      "high": 27,
+      "medium": 78,
+      "low": 37
     }
   },
   "timeline": [
@@ -522,9 +522,29 @@
       "date": "2026-12-21",
       "new": 2,
       "changed": 0
+    },
+    {
+      "date": "2026-12-23",
+      "new": 1,
+      "changed": 0
     }
   ],
   "items": [
+    {
+      "id": "garante_comunicati:https://www.gpdp.it/garante/doc.jsp?ID=10339132",
+      "source_id": "garante_comunicati",
+      "source_label": "Garante Privacy — Comunicati stampa (Italia)",
+      "title": "Email aziendali e conservazione dei metadati. Positiva la decisione di Microsoft",
+      "url": "https://www.gpdp.it/garante/doc.jsp?ID=10339132",
+      "date": "Tue, 22 Dec 2026 01:00:00 GMT",
+      "status": "new",
+      "category": "Comunicazione / News",
+      "relevance": "high",
+      "summary": "Il Garante Privacy ha espresso apprezzamento per la decisione di Microsoft di consentire ai datori di lavoro, dall'8 gennaio 2027, la scelta tra tre opzioni di conservazione dei metadati delle email aziendali (7, 21 o 90 giorni). La misura rileva per la compliance GDPR in materia di minimizzazione dei dati e rispetto delle garanzie sui controlli a distanza nei luoghi di lavoro.",
+      "first_seen": "2026-12-23",
+      "last_change": "2026-12-23",
+      "ts": 1797901200
+    },
     {
       "id": "aepd:f15d8c88-7f4f-4f7f-a4c5-cdf34cfac362",
       "source_id": "aepd",
@@ -532,7 +552,7 @@
       "title": "La AEPD publica recomendaciones y recursos para proteger los datos personales ante la intensificación de los ciberataques",
       "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-aepd-publica-recomendaciones-y-recursos-para-proteger-los",
       "date": "Mon, 21 Dec 2026 13:52:18 +0100",
-      "status": "new",
+      "status": "seen",
       "category": "Comunicazione / News",
       "relevance": "high",
       "summary": "L'AEPD ha pubblicato raccomandazioni per contrastare l'aumento dei ciberattacchi (oltre 8.800 notifiche di breach nel 2026). Il documento include 8 misure per i titolari e risorse sull'IA offensiva. L'Autorità precisa che subire un attacco non costituisce in sé violazione del GDPR: rileva l'adeguatezza delle misure adottate e la diligenza nella gestione dell'incidente.",
@@ -547,7 +567,7 @@
       "title": "La Agencia Española de Protección de Datos y el Colegio de Abogados de Valencia celebran los ‘Diálogos del Día de la Privacidad 2027’",
       "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/agencia-espanola-de-proteccion-de-datos-y-colegio-abogados-valencia",
       "date": "Mon, 21 Dec 2026 10:54:22 +0100",
-      "status": "new",
+      "status": "seen",
       "category": "Altro",
       "relevance": "medium",
       "summary": "[Riassunto AI non disponibile: errore Gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}] La Agencia Española de Protección de Datos y el Colegio de Abogados de Valencia celebran los ‘Diálogos del Día de la Privacidad 2027’",
@@ -578,9 +598,9 @@
       "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-comparte-con-jueces-ucranianos-experiencia-aplicacion-normativa-europea-protecion-datos",
       "date": "Fri, 18 Dec 2026 10:30:30 +0100",
       "status": "seen",
-      "category": "Altro",
-      "relevance": "medium",
-      "summary": "[Riassunto AI non disponibile: errore Gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}] La AEPD comparte con jueces ucranianos su experiencia en la aplicación de la normativa europea de protección de datos",
+      "category": "Comunicazione / News",
+      "relevance": "low",
+      "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha condiviso con la magistratura ucraina la propria esperienza nell'applicazione del regolamento europeo GDPR. L'iniziativa rientra nelle attività di cooperazione internazionale ed empowerment istituzionale. Trattandosi di una nota di carattere informativo, non introduce nuovi obblighi operativi né impatti diretti per le attività di audit e co…",
       "first_seen": "2026-12-18",
       "last_change": "2026-12-18",
       "ts": 1797586230
@@ -698,9 +718,9 @@
       "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-recuerda-necesidad-reforzar-medidas-seguridad-ante-incremento-brechas-datos-personales",
       "date": "Tue, 15 Dec 2026 16:12:43 +0100",
       "status": "seen",
-      "category": "Altro",
+      "category": "Comunicazione / News",
       "relevance": "medium",
-      "summary": "[Riassunto AI non disponibile: errore Gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelangu",
+      "summary": "L'Autorità spagnola (AEPD) ha pubblicato una nota informativa per richiamare i titolari del trattamento alla necessità di rafforzare le misure di sicurezza alla luce dell'incremento di violazioni dei dati personali (data breach). L'avviso rileva per la compliance sollecitando un riesame delle valutazioni dei rischi e dell'adeguatezza delle misure tecniche e organizzative (art. 32 GDPR).",
       "first_seen": "2026-12-16",
       "last_change": "2026-12-16",
       "ts": 1797347563
@@ -818,9 +838,9 @@
       "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-una-nueva-guia-para-la-comunidad-educativa",
       "date": "Mon, 30 Nov 2026 10:00:00 +0100",
       "status": "seen",
-      "category": "Altro",
+      "category": "Linee guida",
       "relevance": "medium",
-      "summary": "[Riassunto AI non disponibile: errore Gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}] La AEPD publica una nueva guía para la comunidad educativa con más de un centenar de preguntas y respuestas",
+      "summary": "L'AEPD ha pubblicato una nuova guida destinata alla comunità educativa, contenente oltre cento domande e risposte. Il documento fornisce indicazioni interpretative sull'applicazione del GDPR nel contesto scolastico, rappresentando un riferimento operativo per la valutazione dei trattamenti di dati e il corretto adempimento degli obblighi di compliance nel settore.",
       "first_seen": "2026-11-30",
       "last_change": "2026-11-30",
       "ts": 1796029200
@@ -850,7 +870,7 @@
       "status": "seen",
       "category": "Altro",
       "relevance": "medium",
-      "summary": "[Riassunto AI non disponibile: errore Gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelangu",
+      "summary": "[Riassunto AI non disponibile: errore Gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}] La AEPD, galardonada con el ‘Premio por la labor en Ciberdefensa’ en los Premios Escudo Digital",
       "first_seen": "2026-11-26",
       "last_change": "2026-11-26",
       "ts": 1795688545
@@ -865,7 +885,7 @@
       "status": "seen",
       "category": "Altro",
       "relevance": "medium",
-      "summary": "[Riassunto AI non disponibile: errore Gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelangu",
+      "summary": "[Riassunto AI non disponibile: errore Gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}] La AEPD y su Red de grupos de investigación suscriben una declaración con las prioridades para investigar en privacidad y nuevas tecnologías",
       "first_seen": "2026-11-26",
       "last_change": "2026-11-26",
       "ts": 1795683600
@@ -908,9 +928,9 @@
       "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/adjunto-de-aepd-francisco-perez-bes-elegido-miembro-mesa-convenio-108",
       "date": "Fri, 20 Nov 2026 12:45:58 +0100",
       "status": "seen",
-      "category": "Altro",
-      "relevance": "medium",
-      "summary": "[Riassunto AI non disponibile: errore Gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}] El adjunto de la AEPD, Francisco Pérez Bes, elegido miembro de la Mesa del Convenio 108, el tratado internacional de referencia en protección de datos",
+      "category": "Comunicazione / News",
+      "relevance": "low",
+      "summary": "Il Vicepresidente dell'AEPD, Francisco Pérez Bes, è stato eletto membro dell'Ufficio di Presidenza (Mesa) del Convenio 108 del Consiglio d'Europa. La nomina rafforza la presenza dell'autorità spagnola nella cooperazione internazionale in materia di data protection. L'evento ha natura prevalentemente istituzionale e non comporta impatti operativi diretti sui processi di compliance dei titolari.",
       "first_seen": "2026-11-26",
       "last_change": "2026-11-26",
       "ts": 1795175158
@@ -1075,7 +1095,7 @@
       "status": "seen",
       "category": "Altro",
       "relevance": "medium",
-      "summary": "[Riassunto AI non disponibile: errore Gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelangu",
+      "summary": "[Riassunto AI non disponibile: errore Gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}] La AEPD publica ‘El estatuto del delegado de protección de datos’, con orientaciones sobre independencia, garantías organizativas y conflictos de intereses",
       "first_seen": "2026-11-19",
       "last_change": "2026-11-19",
       "ts": 1795078800
@@ -1103,9 +1123,9 @@
       "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-archiva-sus-actuaciones-sobre-tiktok-tras--ministerio-fiscal",
       "date": "Mon, 16 Nov 2026 11:30:44 +0100",
       "status": "seen",
-      "category": "Altro",
+      "category": "Provvedimento / Decisione",
       "relevance": "medium",
-      "summary": "[Riassunto AI non disponibile: errore Gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelangu",
+      "summary": "L'AEPD ha archiviato le proprie attività istruttorie su TikTok a seguito della denuncia formale presentata dal Ministerio Fiscal dinanzi all'autorità giudiziaria. Dal punto di vista della compliance, il caso evidenzia l'applicazione delle norme sul raccordo tra procedimento amministrativo sanzionatorio privacy e azione giudiziaria, con la prevalenza del secondo sul primo.",
       "first_seen": "2026-11-17",
       "last_change": "2026-11-17",
       "ts": 1794825044
@@ -1223,9 +1243,9 @@
       "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/como-decide-un-algoritmo-te-invitamos-al-segundo-episodio-de-las-claves",
       "date": "Wed, 04 Nov 2026 12:30:35 +0100",
       "status": "seen",
-      "category": "Altro",
-      "relevance": "medium",
-      "summary": "[Riassunto AI non disponibile: errore Gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}] ¿Cómo decide un algoritmo? Te invitamos a conectarte en directo al segundo episodio de Las claves",
+      "category": "Comunicazione / News",
+      "relevance": "low",
+      "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha diffuso un invito a seguire in diretta il secondo episodio del ciclo 'Las claves', intitolato 'Come decide un algoritmo?'. L'iniziativa ha finalità divulgative e approfondisce il funzionamento dei processi decisionali automatizzati, tema di interesse per la compliance GDPR in materia di algoritmi e intelligenza artificiale.",
       "first_seen": "2026-11-04",
       "last_change": "2026-11-04",
       "ts": 1793791835
@@ -1433,9 +1453,9 @@
       "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/abierta-la-convocatoria-de-articulos-para-tercer-numero-revsita-pit",
       "date": "Thu, 15 Oct 2026 10:00:00 +0200",
       "status": "seen",
-      "category": "Altro",
-      "relevance": "medium",
-      "summary": "[Riassunto AI non disponibile: errore Gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}] Abierta la convocatoria de artículos para el tercer número de la Revista PIT, que abordará la interacción del RGPD con otras normas",
+      "category": "Comunicazione / News",
+      "relevance": "low",
+      "summary": "L'AEPD ha annunciato l'apertura della call for papers per il terzo numero della Revista PIT (Privacidad e Innovación Tecnológica), incentrato sull'interazione del RGPD con altri quadri normativi. L'iniziativa ha natura scientifico-divulgativa e, pur offrendo spunti di approfondimento sull'evoluzione del quadro regolatorio, presenta una rilevanza diretta bassa per le attività di audit operativo.",
       "first_seen": "2026-10-15",
       "last_change": "2026-10-15",
       "ts": 1792051200
@@ -1643,9 +1663,9 @@
       "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-sennala-garantias-para-incorporar-ia-a-sistemas-videovigilancia",
       "date": "Tue, 06 Oct 2026 10:00:00 +0200",
       "status": "seen",
-      "category": "Altro",
-      "relevance": "medium",
-      "summary": "[Riassunto AI non disponibile: errore Gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}] La AEPD señala las garantías para incorporar inteligencia artificial a los sistemas de videovigilancia",
+      "category": "Comunicazione / News",
+      "relevance": "high",
+      "summary": "L'Autorità spagnola per la protezione dei dati (AEPD) ha pubblicato un orientamento sulle garanzie da adottare per l'integrazione di strumenti di intelligenza artificiale nei sistemi di videosorveglianza. La comunicazione evidenzia la necessità di definire presidi di compliance GDPR adeguati a mitigare i rischi per i diritti degli interessati derivanti dall'uso di algoritmi analitici applicati al…",
       "first_seen": "2026-10-07",
       "last_change": "2026-10-07",
       "ts": 1791273600
